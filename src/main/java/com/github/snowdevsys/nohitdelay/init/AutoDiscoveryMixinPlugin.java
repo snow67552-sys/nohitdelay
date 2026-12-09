@@ -1,4 +1,4 @@
-package com.github.snow67552-sys.nohitdelay.init;
+package com.github.snowdevsys.nohitdelay.init;
 
 import org.spongepowered.asm.lib.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;

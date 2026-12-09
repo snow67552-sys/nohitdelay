@@ -1,4 +1,4 @@
-package com.github.snow67552-sys.nohitdelay.mixin;
+package com.github.snowdevsys.nohitdelay.mixin;
 
 import net.minecraft.client.gui.GuiMainMenu;
 import org.spongepowered.asm.mixin.Mixin;
