@@ -1,5 +1,3 @@
-Snow Client (NoHitDelay)
-Copie o texto abaixo, a partir do título Snow Client, e cole no arquivo README.md do projeto.
 Snow Client - NoHitDelay
 Um mod de Minecraft 1.8.9 com um painel dentro do jogo para ligar e desligar módulos.
 O que ele faz
